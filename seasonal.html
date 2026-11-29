@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sezonski recepti – Didina SoulFood Riznica</title>
+  <meta name="description" content="Sezonski recepti koji prate ritam prirode — bundeva, smokve, orasi i toplina jeseni.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=14">
+  <link rel="stylesheet" href="css/responsive.css?v=0e98d90571bb033839a69b9211c54e5d47ced9be">
+  <script>if(localStorage.getItem('didina-theme')==='dark'||(!localStorage.getItem('didina-theme')&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark-mode');</script>
+  <style>.site-header{background:#6B4F3A;border-bottom:2px solid #D8A14A;position:sticky;top:0;z-index:100}.nav-links a{color:rgba(247,241,231,.72);border-bottom:2px solid transparent}.nav-links a.active{color:#D8A14A;border-bottom-color:#D8A14A;font-weight:600}html.dark-mode .site-header{background:#1A1208}</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <nav class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="Didina SoulFood Riznica">
+      <img src="assets/images/logo.svg?v=0e98d90571bb033839a69b9211c54e5d47ced9be" alt="" class="nav-logo-img" aria-hidden="true">
+      <span class="nav-logo-main">Didina SoulFood Riznica</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Meni" aria-expanded="false">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"    data-i18n="nav_home">Početna</a></li>
+      <li><a href="recipes.html"  data-i18n="nav_recipes">Recepti</a></li>
+      <li><a href="seasonal.html" class="active" data-i18n="nav_seasonal">Sezonski</a></li>
+      <li><a href="blog.html"     data-i18n="nav_blog">Blog</a></li>
+      <li><a href="about.html"    data-i18n="nav_about">O meni</a></li>
+      <li><a href="contact.html"  data-i18n="nav_contact">Kontakt</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="sr"><span class="lang-flag">🇷🇸</span>SR</button>
+        <button class="lang-btn"        data-lang="de"><span class="lang-flag">🇩🇪</span>DE</button>
+        <button class="lang-btn"        data-lang="en"><span class="lang-flag">🌐</span>EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      <div class="a11y-wrap">
+        <button class="a11y-btn" id="a11yBtn" aria-label="Accessibility options" aria-expanded="false" aria-controls="a11yPanel">
+          <span class="a11y-icon">Aa</span>
+          <span class="a11y-sub" data-i18n="a11y_btn_label">pristup</span>
+        </button>
+        <div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="Accessibility options">
+          <div class="a11y-panel-title" data-i18n="a11y_panel_title">Pristupačnost</div>
+          <div class="a11y-font-row">
+            <span class="a11y-font-label" data-i18n="a11y_font_size">Veličina teksta</span>
+            <div class="a11y-font-pills">
+              <button class="a11y-font-pill sm" data-size="sm" aria-label="Small text">A</button>
+              <button class="a11y-font-pill md active" data-size="md" aria-label="Medium text">A</button>
+              <button class="a11y-font-pill lg" data-size="lg" aria-label="Large text">A</button>
+            </div>
+          </div>
+          <div class="a11y-toggle-row">
+            <span class="a11y-toggle-icon" aria-hidden="true">🎨</span>
+            <div class="a11y-toggle-text">
+              <div class="a11y-toggle-name" data-i18n="a11y_colorblind">Mod za daltoniste</div>
+              <div class="a11y-toggle-desc" data-i18n="a11y_colorblind_desc">Bez crveno-zelenih kontrasta</div>
+            </div>
+            <button class="a11y-switch" id="colorblindSwitch" role="switch" aria-checked="false"></button>
+          </div>
+          <div class="a11y-toggle-row">
+            <span class="a11y-toggle-icon" aria-hidden="true">🧘</span>
+            <div class="a11y-toggle-text">
+              <div class="a11y-toggle-name" data-i18n="a11y_focus">Fokus mod</div>
+              <div class="a11y-toggle-desc" data-i18n="a11y_focus_desc">Manje smetnji, lakše čitanje</div>
+            </div>
+            <button class="a11y-switch" id="fokusSwitch" role="switch" aria-checked="false"></button>
+          </div>
+          <div class="a11y-panel-note" data-i18n="a11y_saved">Podešavanja se čuvaju automatski.</div>
+        </div>
+      </div>
+      <button class="favorites-btn">
+        🤍 <span class="favorites-btn-label" data-i18n="nav_favorites">Omiljeni</span>
+        <span class="fav-count">0</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero-seasonal">
+  <h1 data-i18n="page_seasonal_title">Sezonski recepti</h1>
+  <p data-i18n="page_seasonal_subtitle">Recepti koji prate ritam prirode — bundeva, smokve, orasi i toplina jeseni</p>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="section">
+  <div class="container">
+
+    <!-- SEARCH & FILTER -->
+    <div class="search-filter-bar">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input
+          type="search"
+          class="search-input"
+          id="searchInput"
+          data-i18n-placeholder="search_placeholder"
+          placeholder="Pretraži recepte..."
+          autocomplete="off"
+          aria-label="Pretraži recepte"
+        >
+      </div>
+      <div class="filter-buttons" id="filterButtons" role="group" aria-label="Filtriraj po kategoriji"></div>
+    </div>
+
+    <p class="results-info" id="resultsInfo"></p>
+
+    <!-- RECIPE GRID — data-seasonal triggers seasonal filter in main.js -->
+    <div class="recipe-grid" id="recipeGrid" data-seasonal="true" aria-live="polite"></div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-logo">Didina SoulFood Riznica</div>
+    <p class="footer-tagline" data-i18n="footer_text">Napravljeno s ljubavlju za sve koji veruju da je hrana jezik duše.</p>
+    <div class="footer-divider"></div>
+    <nav class="footer-nav">
+      <a href="index.html"    data-i18n="nav_home">Početna</a>
+      <a href="recipes.html"  data-i18n="nav_recipes">Recepti</a>
+      <a href="seasonal.html" data-i18n="nav_seasonal">Sezonski</a>
+      <a href="blog.html"     data-i18n="nav_blog">Blog</a>
+      <a href="about.html"    data-i18n="nav_about">O meni</a>
+      <a href="contact.html"  data-i18n="nav_contact">Kontakt</a>
+      <a href="privacy.html"  data-i18n="nav_privacy">Privatnost</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/didinasoulfoodriznica" target="_blank" rel="noopener" class="footer-social-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        @didinasoulfoodriznica
+      </a>
+      <a href="javascript:void(0)" class="footer-social-link" style="opacity:.5;cursor:default" aria-label="Gumroad">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.5 17.5H10c-2.485 0-4.5-2.015-4.5-4.5S7.515 8.5 10 8.5h2.5v2H10c-1.381 0-2.5 1.119-2.5 2.5S8.619 15.5 10 15.5h.5V13H13v4.5h-.5z"/></svg>
+        Gumroad
+      </a>
+    </div>
+    <p class="footer-copy">© 2026 Dragana Stamenković – Didi · Didina SoulFood Riznica. <span data-i18n="footer_rights">Sva prava zadržana.</span></p>
+    <div class="footer-powered">
+      Made by
+      <a href="https://github.com/natasha0824inkf" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        natasha0824inkf · 2026
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- FAVORITES PANEL -->
+<aside class="favorites-panel" id="favoritesPanel">
+  <div class="favorites-panel-header">
+    <span class="favorites-panel-title" data-i18n="favorites_title">Moji omiljeni recepti</span>
+    <button class="close-favorites-btn" id="closeFavPanel">×</button>
+  </div>
+  <div class="favorites-list" id="favoritesList"></div>
+</aside>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" tabindex="-1">
+    <div class="modal-header">
+      <button class="modal-close" id="closeModal" aria-label="Zatvori">×</button>
+      <div class="modal-category-badge" id="modalCategory"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+    </div>
+    <div id="modalHeroImage" class="modal-hero-image" hidden></div>
+    <div class="modal-body">
+      <div class="modal-meta-item" id="modalTime"></div>
+      <blockquote class="modal-comment" id="modalComment" hidden></blockquote>
+      <h3 class="modal-section-title" data-i18n="ingredients">Sastojci</h3>
+      <ul class="ingredients-list" id="modalIngredients"></ul>
+      <h3 class="modal-section-title" data-i18n="instructions">Priprema</h3>
+      <ol class="instructions-list" id="modalInstructions"></ol>
+      <div class="modal-actions">
+        <button class="modal-fav-btn" id="modalFavBtn">🤍 <span data-i18n="add_favorite">Dodaj u omiljene</span></button>
+        <button class="modal-share-btn" id="modalShareBtn">↗ <span data-i18n="share_recipe">Podeli recept</span></button>
+      </div>
+      <div class="modal-nav">
+        <button class="modal-nav-btn" id="modalPrevBtn">← <span data-i18n="prev_recipe">Prethodni</span></button>
+        <button class="modal-nav-btn" id="modalNextBtn"><span data-i18n="next_recipe">Sledeći</span> →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/translations.js?v=14"></script>
+<script src="js/recipes-data.js?v=14"></script>
+<script src="js/main.js?v=14"></script>
+</body>
+</html>

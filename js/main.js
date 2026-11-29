@@ -495,13 +495,15 @@ function renderRecipes() {
   const grid = document.getElementById('recipeGrid');
   if (!grid) return;
 
+  const isSeasonalPage = grid.dataset.seasonal === 'true';
   const filtered = recipes.filter(recipe => {
     const matchCat = activeFilter === 'all' || recipe.category === activeFilter;
     const q        = searchQuery.toLowerCase();
     const title    = tr(recipe.title).toLowerCase();
     const sub      = tr(recipe.subtitle).toLowerCase();
     const matchSearch = !q || title.includes(q) || sub.includes(q) || recipe.category.toLowerCase().includes(q);
-    return matchCat && matchSearch;
+    const matchSeasonal = !isSeasonalPage || recipe.seasonal === true;
+    return matchCat && matchSearch && matchSeasonal;
   });
 
   const infoEl = document.getElementById('resultsInfo');

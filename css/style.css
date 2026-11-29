@@ -57,10 +57,11 @@ html.dark-mode .site-header { background: #1A1208; border-bottom-color: var(--co
 html.dark-mode .hero {
   background: linear-gradient(140deg, #180C04 0%, #221008 45%, #120804 100%);
 }
-html.dark-mode .page-hero-recipes { background: linear-gradient(140deg, #180C04, #221008 55%, #120804); }
-html.dark-mode .page-hero-about   { background: linear-gradient(140deg, #120804, #180C04 55%, #221008); }
-html.dark-mode .page-hero-contact { background: linear-gradient(140deg, #221008, #180C04 60%, #0E0602); }
-html.dark-mode .page-hero-blog    { background: linear-gradient(140deg, #180C04, #221008 55%, #120804); }
+html.dark-mode .page-hero-recipes  { background: linear-gradient(140deg, #180C04, #221008 55%, #120804); }
+html.dark-mode .page-hero-about    { background: linear-gradient(140deg, #120804, #180C04 55%, #221008); }
+html.dark-mode .page-hero-contact  { background: linear-gradient(140deg, #221008, #180C04 60%, #0E0602); }
+html.dark-mode .page-hero-blog     { background: linear-gradient(140deg, #180C04, #221008 55%, #120804); }
+html.dark-mode .page-hero-seasonal { background: linear-gradient(140deg, #1A0E02, #261404 55%, #1E1002); }
 
 html.dark-mode .cat-card-morning    { background: linear-gradient(140deg, #C07838, #5A2E08); box-shadow: 0 6px 22px rgba(192,120,56,.22); }
 html.dark-mode .cat-card-refreshing { background: linear-gradient(140deg, #5DA840, #1E4010); box-shadow: 0 6px 22px rgba(93,168,64,.28); }
@@ -506,6 +507,7 @@ html[data-font-size="lg"] { font-size: 20px; }
 .page-hero-about    { background: linear-gradient(140deg,#221008,#2A1608 55%,#3A2010); }
 .page-hero-contact  { background: linear-gradient(140deg,#3A2010,#2A1608 60%,#1A0C04); }
 .page-hero-blog     { background: linear-gradient(140deg,#2A1608,#3A2010 55%,#221008); }
+.page-hero-seasonal { background: linear-gradient(140deg,#2D1A04,#4A2A0A 55%,#331E06); }
 
 /* ---- MODAL ---- */
 .modal-overlay {
