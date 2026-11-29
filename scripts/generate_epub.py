@@ -263,6 +263,8 @@ SECTIONS = [
             ('14',   None),
             ('26',   None),
             ('40',   None),
+            ('64',   None),
+            ('67',   None),
         ],
     },
     {
@@ -285,6 +287,7 @@ SECTIONS = [
             ('28',   None),
             ('53',   None),
             ('32',   None),
+            ('63',   None),
         ],
     },
     {
@@ -322,6 +325,8 @@ SECTIONS = [
             ('31',   None),
             ('56',   None),
             ('61',   None),
+            ('62',   None),
+            ('65',   None),
         ],
     },
     {
@@ -340,6 +345,7 @@ SECTIONS = [
             ('48',   None),
             ('50',   None),
             ('9',    None),
+            ('66',   None),
         ],
     },
     {
