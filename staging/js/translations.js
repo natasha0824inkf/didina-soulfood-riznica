@@ -68,6 +68,10 @@ const translations = {
 
     page_recipes_title: 'Svi recepti',
     page_recipes_subtitle: 'Pronađite savršen recept za svaki trenutak dana',
+    page_seasonal_title: 'Sezonski recepti',
+    page_seasonal_subtitle: 'Recepti koji prate ritam prirode — bundeva, smokve, orasi i toplina jeseni',
+    nav_seasonal: 'Sezonski recepti',
+    cat_seasonal: 'Sezonski',
 
     footer_text: 'Napravljeno s ljubavlju za sve koji veruju da je hrana jezik duše.',
     footer_rights: 'Sva prava zadržana.',
@@ -92,6 +96,15 @@ const translations = {
     blog_published: 'Objavljeno',
     blog_by: 'Piše',
     blog_empty: 'Uskoro novi tekstovi.',
+
+    a11y_btn_label: 'pristup',
+    a11y_panel_title: 'Pristupačnost',
+    a11y_font_size: 'Veličina teksta',
+    a11y_colorblind: 'Bez boja',
+    a11y_colorblind_desc: 'Sivi tonovi, lakše razlikovanje',
+    a11y_focus: 'Fokus mod',
+    a11y_focus_desc: 'Manje smetnji, lakše čitanje',
+    a11y_saved: 'Podešavanja se čuvaju automatski.',
 
     nav_privacy: 'Privatnost',
     privacy_title: 'Politika privatnosti',
@@ -181,6 +194,10 @@ const translations = {
 
     page_recipes_title: 'Alle Rezepte',
     page_recipes_subtitle: 'Das richtige Rezept für jeden Moment des Tages',
+    page_seasonal_title: 'Saisonale Rezepte',
+    page_seasonal_subtitle: 'Rezepte im Rhythmus der Natur — Kürbis, Feigen, Walnüsse und Herbstwärme',
+    nav_seasonal: 'Saisonal',
+    cat_seasonal: 'Saisonal',
 
     footer_text: 'Mit Liebe gemacht — für alle, die glauben, dass Essen die Sprache der Seele ist.',
     footer_rights: 'Alle Rechte vorbehalten.',
@@ -205,6 +222,15 @@ const translations = {
     blog_published: 'Veröffentlicht am',
     blog_by: 'Von',
     blog_empty: 'Bald neue Texte.',
+
+    a11y_btn_label: 'Zugang',
+    a11y_panel_title: 'Barrierefreiheit',
+    a11y_font_size: 'Schriftgröße',
+    a11y_colorblind: 'Ohne Farben',
+    a11y_colorblind_desc: 'Graustufen, leichter zu unterscheiden',
+    a11y_focus: 'Ruhiger Modus',
+    a11y_focus_desc: 'Ohne Animationen und Ablenkungen',
+    a11y_saved: 'Einstellungen werden automatisch gespeichert.',
 
     nav_privacy: 'Datenschutz',
     privacy_title: 'Datenschutzerklärung',
@@ -294,6 +320,10 @@ const translations = {
 
     page_recipes_title: 'All Recipes',
     page_recipes_subtitle: 'The right recipe for every kind of day',
+    page_seasonal_title: 'Seasonal Recipes',
+    page_seasonal_subtitle: 'Recipes that follow the rhythm of nature — squash, figs, walnuts and autumn warmth',
+    nav_seasonal: 'Seasonal',
+    cat_seasonal: 'Seasonal',
 
     footer_text: 'Made with love, for everyone who believes food is the language of the soul.',
     footer_rights: 'All rights reserved.',
@@ -318,6 +348,15 @@ const translations = {
     blog_published: 'Published on',
     blog_by: 'By',
     blog_empty: 'More posts coming soon.',
+
+    a11y_btn_label: 'access',
+    a11y_panel_title: 'Accessibility',
+    a11y_font_size: 'Text size',
+    a11y_colorblind: 'Without color',
+    a11y_colorblind_desc: 'Greyscale — easier to distinguish',
+    a11y_focus: 'Calm mode',
+    a11y_focus_desc: 'No animations or visual distractions',
+    a11y_saved: 'Settings are saved automatically.',
 
     nav_privacy: 'Privacy',
     privacy_title: 'Privacy Policy',

@@ -350,7 +350,7 @@ const recipes = [
     },
     note: "",
     image: "assets/images/mini-pice-od-patlidzana.png",
-    imgPos: "center 45%",
+    imgPos: "center 55%",
     category: "Recepti kada ne znam šta da kuvam"
   },
   {
@@ -1794,7 +1794,8 @@ const recipes = [
     note: "Kolač je još ukusniji dan posle, kada se ukusi sjedine i tekstura postane savršeno sočna.",
     image: "assets/images/zimski-kolac-sa-bundevom.png",
     imgPos: "center 60%",
-    category: "Recepti koji mirišu iz rerne"
+    category: "Recepti koji mirišu iz rerne",
+    seasonal: true
   },
   {
     number: "52",
@@ -2000,7 +2001,7 @@ const recipes = [
   },
   {
     number: "56",
-    title: { sr: "Burek sa sirom", de: "Käse-Burek", en: "Cheese Burek" },
+    title: { sr: "Burek sa sirom i spanaćem", de: "Käse-Spinat-Burek", en: "Cheese and Spinach Burek" },
     subtitle: {
       sr: "Zvezda moje kuhinje i Instagrama",
       de: "Der Star meiner Küche und meines Instagrams",
@@ -2013,9 +2014,9 @@ const recipes = [
     },
     prep_time: { sr: "oko 30 minuta", de: "ca. 30 Minuten", en: "about 30 minutes" },
     ingredients: {
-      sr: ["250 g tankih kora za pitu", "350 g sitnog sira", "2–3 kašike ulja", "50 ml tople vode"],
-      de: ["250 g dünne Filoteigblätter", "350 g krümeliger Weißkäse", "2–3 EL Öl", "50 ml warmes Wasser"],
-      en: ["250 g thin filo pastry sheets", "350 g crumbly white cheese", "2–3 tbsp oil", "50 ml warm water"]
+      sr: ["250 g tankih kora za pitu", "350 g sitnog sira", "200 g svežeg ili smrznutog spanaća", "2–3 kašike ulja", "50 ml tople vode"],
+      de: ["250 g dünne Filoteigblätter", "350 g krümeliger Weißkäse", "200 g frischer oder gefrorener Spinat", "2–3 EL Öl", "50 ml warmes Wasser"],
+      en: ["250 g thin filo pastry sheets", "350 g crumbly white cheese", "200 g fresh or frozen spinach", "2–3 tbsp oil", "50 ml warm water"]
     },
     instructions: {
       sr: [
@@ -2054,7 +2055,7 @@ const recipes = [
     },
     note: "A onda samo preseci tu hrskavu koricu i slušaj zvuk. 😋",
     image: "assets/images/burek-sa-sirom.jpg",
-    imgPos: "center 42%",
+    imgPos: "center 25%",
     category: "Recepti koji mirišu iz rerne"
   },
   {
@@ -2106,5 +2107,806 @@ const recipes = [
     image: "assets/images/slani-krekeri-sa-semenkama.jpg",
     imgPos: "center 33%",
     category: "Recepti koji mirišu iz rerne"
+  },
+  {
+    number: "58",
+    title: {
+      sr: "Pečeni slatki krompir sa fetom i povrćem",
+      de: "Gebackene Süßkartoffel mit Feta und Gemüse",
+      en: "Baked Sweet Potato with Feta and Vegetables"
+    },
+    subtitle: {
+      sr: "Jednostavan, topao i ukusan obrok koji se priprema gotovo bez truda. Odlično se slaže sa slanom fetom, svežim povrćem i maslinama.",
+      de: "Einfach, warm und köstlich – fast ohne Aufwand zubereitet. Perfekt mit salzigem Feta, frischem Gemüse und Oliven.",
+      en: "Simple, warm and delicious – made with almost no effort. Goes beautifully with salty feta, fresh vegetables and olives."
+    },
+    author_comment: {
+      sr: "Nekad je najjednostavnija stvar i najukusnija.",
+      de: "Manchmal ist das Einfachste auch das Köstlichste.",
+      en: "Sometimes the simplest thing is the most delicious."
+    },
+    prep_time: {
+      sr: "5 min priprema + 40 min pečenje",
+      de: "5 Min. Vorbereitung + 40 Min. Backen",
+      en: "5 min prep + 40 min baking"
+    },
+    ingredients: {
+      sr: ["1 slatki krompir", "malo ulja", "so po ukusu", "feta sir", "paradajz", "rukola", "masline"],
+      de: ["1 Süßkartoffel", "etwas Öl", "Salz nach Geschmack", "Feta-Käse", "Tomaten", "Rucola", "Oliven"],
+      en: ["1 sweet potato", "a little oil", "salt to taste", "feta cheese", "tomatoes", "rocket", "olives"]
+    },
+    instructions: {
+      sr: [
+        "Slatki krompir prepolovi po dužini, a zatim nožem napravi nekoliko plitkih rezova po dijagonali.",
+        "Premaži ga uljem sa obe strane i posoli po ukusu.",
+        "Stavi u zagrejanu rernu i peci oko 20 minuta sa jedne strane. Zatim ga okreni i peci još oko 20 minuta, dok lepo ne omekša i blago se zapeče.",
+        "Serviraj topao uz feta sir, paradajz, rukolu i masline."
+      ],
+      de: [
+        "Süßkartoffel der Länge nach halbieren, dann mit einem Messer diagonal einritzen.",
+        "Mit Öl von beiden Seiten bestreichen und nach Geschmack salzen.",
+        "Im vorgeheizten Ofen ca. 20 Minuten von einer Seite backen. Dann wenden und weitere ca. 20 Minuten backen, bis sie schön weich und leicht gebräunt ist.",
+        "Warm servieren mit Feta-Käse, Tomaten, Rucola und Oliven."
+      ],
+      en: [
+        "Halve the sweet potato lengthways, then score a few shallow diagonal cuts with a knife.",
+        "Brush with oil on both sides and season with salt to taste.",
+        "Bake in a preheated oven for about 20 minutes on one side. Flip and bake for another 20 minutes, until soft and lightly caramelised.",
+        "Serve warm with feta, tomatoes, rocket and olives."
+      ]
+    },
+    note: "Jednostavno, šareno i savršeno za laganu večeru. 😋",
+    image: "assets/images/peceni-slatki-krompir-sa-fetom.jpg",
+    imgPos: "center 80%",
+    category: "Recepti kada ne znam šta da kuvam"
+  },
+  {
+    number: "59",
+    title: {
+      sr: "Domaća pica sa pestom, paradajzom i sirom",
+      de: "Hausgemachte Pizza mit Pesto, Tomaten und Käse",
+      en: "Homemade Pizza with Pesto, Tomatoes and Cheese"
+    },
+    subtitle: {
+      sr: "Domaće testo, pesto, paradajz i feta — sve što treba.",
+      de: "Hausgemachter Teig, Pesto, Tomaten und Feta — alles, was man braucht.",
+      en: "Homemade dough, pesto, tomatoes and feta — everything you need."
+    },
+    author_comment: {
+      sr: "Malo šta se meri sa mirisom domaće pice iz rerne.",
+      de: "Wenig kommt an den Duft selbstgemachter Pizza aus dem Ofen heran.",
+      en: "Not much can match the smell of homemade pizza from the oven."
+    },
+    prep_time: {
+      sr: "30 min + 30–45 min dizanje + 10–15 min pečenje",
+      de: "30 Min. + 30–45 Min. Gehzeit + 10–15 Min. Backen",
+      en: "30 min + 30–45 min rising + 10–15 min baking"
+    },
+    ingredient_sections: {
+      sr: [
+        { title: "Za testo", items: ["300 g brašna", "150 ml mlake vode", "½ kesice suvog kvasca", "1 kašičica šećera", "½ kašičice soli", "1 kašika maslinovog ulja"] },
+        { title: "Za nadev", items: ["2–3 kašike pesta", "1 veći paradajz", "oko 150 g feta sira", "origano po ukusu"] }
+      ],
+      de: [
+        { title: "Für den Teig", items: ["300 g Mehl", "150 ml lauwarmes Wasser", "½ Päckchen Trockenhefe", "1 TL Zucker", "½ TL Salz", "1 EL Olivenöl"] },
+        { title: "Für den Belag", items: ["2–3 EL Pesto", "1 große Tomate", "ca. 150 g Feta-Käse", "Oregano nach Geschmack"] }
+      ],
+      en: [
+        { title: "For the dough", items: ["300 g flour", "150 ml lukewarm water", "½ sachet dry yeast", "1 tsp sugar", "½ tsp salt", "1 tbsp olive oil"] },
+        { title: "For the topping", items: ["2–3 tbsp pesto", "1 large tomato", "about 150 g feta cheese", "oregano to taste"] }
+      ]
+    },
+    instructions: {
+      sr: [
+        "U mlaku vodu dodaj kvasac i šećer, promešaj i ostavi nekoliko minuta.",
+        "Pomešaj brašno i so, dodaj vodu sa kvascem i ulje, pa umesi glatko testo. Pokrij i ostavi 30–45 minuta da naraste.",
+        "Rernu zagrej na 250°C.",
+        "Na blago pobrašnjenom papiru razvuci testo u željeni oblik.",
+        "Premaži pestom, ostavljajući 1–2 cm ivice.",
+        "Rasporedi kolutove paradajza i dodaj feta sir.",
+        "Peci na donjoj rešetki 10–15 minuta, dok ivice ne porumene.",
+        "Po želji, posle pečenja dodaj svež bosiljak ili rukolu."
+      ],
+      de: [
+        "Hefe und Zucker in lauwarmes Wasser geben, umrühren und einige Minuten stehen lassen.",
+        "Mehl und Salz mischen, Hefewasser und Öl hinzufügen, zu einem glatten Teig kneten. Abdecken und 30–45 Minuten gehen lassen.",
+        "Backofen auf 250°C vorheizen.",
+        "Den Teig auf leicht bemehltem Backpapier in die gewünschte Form ausrollen.",
+        "Mit Pesto bestreichen, dabei 1–2 cm Rand freilassen.",
+        "Tomatenscheiben verteilen und Feta-Käse darüber geben.",
+        "Im unteren Drittel des Ofens 10–15 Minuten backen, bis der Rand goldbraun ist.",
+        "Nach Belieben frisches Basilikum oder Rucola nach dem Backen hinzufügen."
+      ],
+      en: [
+        "Combine yeast and sugar in lukewarm water, stir and leave for a few minutes.",
+        "Mix flour and salt, add the yeast water and oil, knead into a smooth dough. Cover and leave to rise for 30–45 minutes.",
+        "Preheat oven to 250°C.",
+        "Roll out the dough on lightly floured baking paper into your desired shape.",
+        "Spread pesto over the dough, leaving a 1–2 cm border.",
+        "Arrange tomato slices and add feta cheese.",
+        "Bake on the lower rack for 10–15 minutes, until the edges are golden brown.",
+        "Add fresh basil or rocket after baking if desired."
+      ]
+    },
+    note: "Najbolje je jesti odmah — direktno iz rerne. 🍕",
+    image: "assets/images/domaca-pica-sa-pestom-1.jpg",
+    imgPos: "center 40%",
+    category: "Recepti koji mirišu iz rerne"
+  },
+  {
+    number: "60",
+    title: {
+      sr: "Tart sa jabukom i marcipanom",
+      de: "Tarte mit Apfel und Marzipan",
+      en: "Apple and Marzipan Tart"
+    },
+    subtitle: {
+      sr: "Lisnato testo, jabuka, marcipan i cimet — za pola sata na stolu.",
+      de: "Blätterteig, Apfel, Marzipan und Zimt — in einer halben Stunde fertig.",
+      en: "Puff pastry, apple, marzipan and cinnamon — on the table in half an hour."
+    },
+    author_comment: {
+      sr: "Nekad je najlepša stvar ona koja se napravi gotovo bez truda.",
+      de: "Manchmal ist das Schönste das, was fast ohne Mühe entsteht.",
+      en: "Sometimes the loveliest things are the ones that come together with almost no effort."
+    },
+    prep_time: {
+      sr: "10 min + 20–25 min pečenje",
+      de: "10 Min. + 20–25 Min. Backen",
+      en: "10 min + 20–25 min baking"
+    },
+    ingredients: {
+      sr: ["1 pakovanje lisnatog testa", "1 jabuka", "100 g marcipana", "1 jaje za premazivanje", "malo cimeta"],
+      de: ["1 Packung Blätterteig", "1 Apfel", "100 g Marzipan", "1 Ei zum Bestreichen", "etwas Zimt"],
+      en: ["1 pack of puff pastry", "1 apple", "100 g marzipan", "1 egg for brushing", "a little cinnamon"]
+    },
+    instructions: {
+      sr: [
+        "Rernu zagrej na 200°C.",
+        "Lisnato testo razvuci na papiru za pečenje.",
+        "Marcipan rasporedi po sredini testa, ostavljajući oko 2 cm ivice.",
+        "Jabuku operi, očisti i iseci na tanke kriške. Rasporedi ih preko marcipana i pospi cimetom.",
+        "Ivice testa blago presavij ka unutra.",
+        "Umuti jaje i premaži ivice testa.",
+        "Peci 20–25 minuta, dok testo ne postane zlatno i hrskavo.",
+        "Ostavi da se malo prohladi i serviraj blago toplo."
+      ],
+      de: [
+        "Backofen auf 200°C vorheizen.",
+        "Blätterteig auf Backpapier ausrollen.",
+        "Marzipan auf der Mitte des Teigs verteilen, dabei ca. 2 cm Rand freilassen.",
+        "Apfel waschen, schälen und in dünne Scheiben schneiden. Über dem Marzipan verteilen und mit Zimt bestreuen.",
+        "Die freien Teigränder leicht nach innen falten.",
+        "Ei verquirlen und die Teigränder damit bestreichen.",
+        "Ca. 20–25 Minuten backen, bis der Teig goldbraun und knusprig ist.",
+        "Einige Minuten abkühlen lassen und noch leicht warm servieren."
+      ],
+      en: [
+        "Preheat oven to 200°C.",
+        "Roll out the puff pastry on baking paper.",
+        "Spread marzipan over the centre of the pastry, leaving about 2 cm free border.",
+        "Wash, peel and thinly slice the apple. Arrange over the marzipan and sprinkle with cinnamon.",
+        "Gently fold the free pastry edges inward.",
+        "Beat the egg and brush the pastry edges.",
+        "Bake for 20–25 minutes until golden and crisp.",
+        "Leave to cool for a few minutes and serve slightly warm."
+      ]
+    },
+    note: "Savršeno uz kafu. ☕",
+    image: "assets/images/tart-sa-jabukom-i-marcipanom.jpg",
+    imgPos: "center 50%",
+    category: "Recepti uz kafu"
+  },
+  {
+    number: "61",
+    title: { sr: "Rustične ovsene zemičke sa semenkama i kimom", de: "Rustikale Hafer-Brötchen mit Kernen und Kümmel", en: "Rustic Oat Rolls with Seeds and Caraway" },
+    subtitle: {
+      sr: "Bez belog brašna · Bez kvasca · Bez čekanja",
+      de: "Ohne Weißmehl · Ohne Hefe · Ohne Wartezeit",
+      en: "No white flour · No yeast · No waiting"
+    },
+    author_comment: {
+      sr: "Nekad mi se ne da praviti klasičan hleb, ali bez peciva ipak ne mogu. Ove zemičke su moj kompromis — zdrave, srdačne i gotove za sat vremena.",
+      de: "Manchmal fehlt mir die Geduld für klassisches Brot, aber ohne Gebäck geht es bei mir nicht. Diese Brötchen sind mein Kompromiss — gesund, herzhaft und in einer Stunde fertig.",
+      en: "Sometimes I can't face making proper bread, but I can't go without something baked either. These rolls are my compromise — wholesome, hearty and ready in an hour."
+    },
+    prep_time: { sr: "oko 60 minuta", de: "ca. 60 Minuten", en: "about 60 minutes" },
+    ingredients: {
+      sr: [
+        "150 g grčkog jogurta",
+        "1 jaje",
+        "1 kašika maslinovog ulja",
+        "200 g samlevenih ovsenih pahuljica",
+        "1 kašika celih ovsenih pahuljica",
+        "1 kašičica praška za pecivo",
+        "½ kašičice soli",
+        "3 kašike samlevenih semenki suncokreta",
+        "1 kašika samlevenih semenki bundeve",
+        "1 kašika samlevenog lana",
+        "2 kašike čia semenki",
+        "1 ravna kašika kima (opcionalno)",
+        "malo susama i ½ kašike celih semenki bundeve za posipanje"
+      ],
+      de: [
+        "150 g griechischer Joghurt",
+        "1 Ei",
+        "1 EL Olivenöl",
+        "200 g gemahlene Haferflocken",
+        "1 EL ganze Haferflocken",
+        "1 TL Backpulver",
+        "½ TL Salz",
+        "3 EL gemahlene Sonnenblumenkerne",
+        "1 EL gemahlene Kürbiskerne",
+        "1 EL gemahlener Leinsamen",
+        "2 EL Chiasamen",
+        "1 gestr. EL Kümmel (optional)",
+        "etwas Sesam und ½ EL ganze Kürbiskerne zum Bestreuen"
+      ],
+      en: [
+        "150 g Greek yogurt",
+        "1 egg",
+        "1 tbsp olive oil",
+        "200 g ground rolled oats",
+        "1 tbsp whole rolled oats",
+        "1 tsp baking powder",
+        "½ tsp salt",
+        "3 tbsp ground sunflower seeds",
+        "1 tbsp ground pumpkin seeds",
+        "1 tbsp ground flaxseed",
+        "2 tbsp chia seeds",
+        "1 level tbsp caraway seeds (optional)",
+        "a little sesame and ½ tbsp whole pumpkin seeds for sprinkling"
+      ]
+    },
+    instructions: {
+      sr: [
+        "U većoj činiji pomešaj sve samlevene pahuljice, semenke, cele ovsene pahuljice, kim, so i prašak za pecivo.",
+        "Umešaj grčki jogurt, jaje i maslinovo ulje.",
+        "Sve dobro sjedini, pa ostavi smesu 10 minuta da semenke upiju vlagu.",
+        "Kašikom vadi smesu i vlažnim rukama oblikuj male zemičke.",
+        "Poređaj ih na pleh obložen papirom za pečenje, a zatim pospi semenkama bundeve i susama.",
+        "Peci u prethodno zagrejanoj rerni na 190 °C oko 40 minuta, dok zemičke ne dobiju lepu, tamnozlatnu koricu.",
+        "Ostavi da se prohlade."
+      ],
+      de: [
+        "In einer großen Schüssel alle gemahlenen Flocken, Kerne, ganze Haferflocken, Kümmel, Salz und Backpulver vermischen.",
+        "Griechischen Joghurt, Ei und Olivenöl untermischen.",
+        "Alles gut vermengen, dann die Masse 10 Minuten ruhen lassen, damit die Kerne die Feuchtigkeit aufnehmen.",
+        "Mit einem Löffel die Masse entnehmen und mit feuchten Händen kleine Brötchen formen.",
+        "Auf einem mit Backpapier ausgelegten Blech anrichten und mit Kürbiskernen und Sesam bestreuen.",
+        "Im vorgeheizten Ofen bei 190 °C ca. 40 Minuten backen, bis die Brötchen eine schöne, dunkelgoldene Kruste haben.",
+        "Etwas abkühlen lassen."
+      ],
+      en: [
+        "In a large bowl, mix all the ground oats, seeds, whole oats, caraway, salt and baking powder together.",
+        "Stir in the Greek yogurt, egg and olive oil.",
+        "Combine everything well, then leave the mixture to rest for 10 minutes so the seeds absorb the moisture.",
+        "Scoop the mixture with a spoon and shape small rolls with wet hands.",
+        "Place on a baking tray lined with parchment paper and sprinkle with pumpkin seeds and sesame.",
+        "Bake in a preheated oven at 190 °C for about 40 minutes, until the rolls develop a beautiful, dark golden crust.",
+        "Allow to cool."
+      ]
+    },
+    note: "Pre sečenja ih ostavi malo da se prohlade kako bi se unutrašnjost lepo stegla. Kim daje fin aromatičan ukus, ali ako nisi ljubitelj, slobodno ga izostavi.",
+    image: "assets/images/ovsene-zemicke-sa-semenkama.jpg",
+    imgPos: "center 50%",
+    category: "Recepti koji mirišu iz rerne"
+  },
+  {
+    number: "62",
+    title: {
+      sr: "Punjena Hokkaido bundeva sa mlevenim mesom",
+      de: "Gefüllter Hokkaido-Kürbis mit Hackfleisch",
+      en: "Stuffed Hokkaido Squash with Minced Meat"
+    },
+    subtitle: {
+      sr: "Jesen na tanjiru — slatka bundeva i začinjeno meso",
+      de: "Herbst auf dem Teller — süßer Kürbis und gewürztes Fleisch",
+      en: "Autumn on a plate — sweet squash and seasoned meat"
+    },
+    author_comment: {
+      sr: "Hokkaido bundeva je savršena za punjenje jer se može jesti sa korom. Miris koji se širi iz rerne dok se peče je čista magija jeseni.",
+      de: "Der Hokkaido-Kürbis eignet sich perfekt zum Füllen, denn er kann mit Schale gegessen werden. Der Duft, der aus dem Ofen strömt, während er backt, ist pure Herbstmagie.",
+      en: "Hokkaido squash is perfect for stuffing because it can be eaten with the skin. The aroma spreading from the oven while it bakes is pure autumn magic."
+    },
+    prep_time: {
+      sr: "oko 50 minuta",
+      de: "ca. 50 Minuten",
+      en: "about 50 minutes"
+    },
+    ingredients: {
+      sr: [
+        "½ Hokkaido bundeve",
+        "200 g mlevenog mesa",
+        "1 glavica crnog luka",
+        "so po ukusu",
+        "biber po ukusu",
+        "aleva paprika po ukusu",
+        "malo ulja za prženje i premazivanje"
+      ],
+      de: [
+        "½ Hokkaido-Kürbis",
+        "200 g Hackfleisch",
+        "1 Zwiebel",
+        "Salz nach Geschmack",
+        "Pfeffer nach Geschmack",
+        "Paprikapulver nach Geschmack",
+        "etwas Öl zum Braten und Bestreichen"
+      ],
+      en: [
+        "½ Hokkaido squash",
+        "200 g minced meat",
+        "1 onion",
+        "salt to taste",
+        "pepper to taste",
+        "sweet paprika to taste",
+        "a little oil for frying and brushing"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Zagrej rernu na 200 °C.",
+        "Hokkaido bundevu prepolovi, ukloni semenke i kašikom malo izdubi unutrašnjost da bude prostranija za fil. Unutrašnjost premaži uljem i posoli.",
+        "Na zagrejanom ulju proprži sitno iseckan crni luk dok ne omekša i postane staklast.",
+        "Dodaj mleveno meso i prži dok ne promeni boju. Začini solju, biberom i alevom paprikom po ukusu.",
+        "Napuni bundeve mešavinom mesa i luka.",
+        "Peci u rerni oko 35–40 minuta, dok bundeva ne omekša i dobije zlatnu koricu."
+      ],
+      de: [
+        "Den Ofen auf 200 °C vorheizen.",
+        "Den Hokkaido-Kürbis halbieren, die Kerne entfernen und mit einem Löffel das Innere etwas aushöhlen, um mehr Platz für die Füllung zu schaffen. Das Innere mit Öl bestreichen und salzen.",
+        "In erhitztem Öl die fein gehackte Zwiebel glasig braten.",
+        "Das Hackfleisch hinzufügen und anbraten, bis es die Farbe wechselt. Mit Salz, Pfeffer und Paprikapulver nach Geschmack würzen.",
+        "Die Kürbishälften mit der Fleisch-Zwiebel-Mischung füllen.",
+        "Im Ofen ca. 35–40 Minuten backen, bis der Kürbis weich ist und eine goldene Kruste bekommt."
+      ],
+      en: [
+        "Preheat the oven to 200 °C.",
+        "Halve the Hokkaido squash, remove the seeds and scoop out the inside a little with a spoon to make more room for the filling. Brush the inside with oil and season with salt.",
+        "In heated oil, fry the finely chopped onion until soft and translucent.",
+        "Add the minced meat and fry until it changes colour. Season with salt, pepper and sweet paprika to taste.",
+        "Fill the squash halves with the meat and onion mixture.",
+        "Bake in the oven for about 35–40 minutes, until the squash is tender and has a golden crust."
+      ]
+    },
+    image: "assets/images/punjena-hokkaido-bundeva.jpg",
+    imgPos: "center 50%",
+    category: "Recepti koji mirišu iz rerne",
+    seasonal: true
+  },
+  {
+    number: "63",
+    title: {
+      sr: "Kremasta supa od bundeve sa kokosovim mlekom",
+      de: "Cremige Kürbissuppe mit Kokosmilch",
+      en: "Creamy Pumpkin Soup with Coconut Milk"
+    },
+    subtitle: {
+      sr: "Topla, mirisna i svilenkasta — savršena za hladne jesenje dane",
+      de: "Warm, aromatisch und seidig — perfekt für kühle Herbsttage",
+      en: "Warm, fragrant and silky — perfect for cool autumn days"
+    },
+    author_comment: {
+      sr: "Ova supa greje iznutra. Kombinacija bundeve, kokosovog mleka i začina kao što su kurkuma i kari čini je bogatom i aromatičnom. Savršena uz hrskavi hleb.",
+      de: "Diese Suppe wärmt von innen. Die Kombination aus Kürbis, Kokosmilch und Gewürzen wie Kurkuma und Curry macht sie reich und aromatisch. Perfekt mit knusprigem Brot.",
+      en: "This soup warms from the inside. The combination of pumpkin, coconut milk and spices like turmeric and curry makes it rich and aromatic. Perfect with crusty bread."
+    },
+    prep_time: {
+      sr: "oko 45 minuta",
+      de: "ca. 45 Minuten",
+      en: "about 45 minutes"
+    },
+    ingredients: {
+      sr: [
+        "1 Hokkaido bundeva (ili druga vrsta bundeve)",
+        "1 krompir",
+        "1 crni luk",
+        "1 šargarepa",
+        "1 parče svežeg đumbira (oko 2 cm)",
+        "2 čena belog luka",
+        "200 ml kokosovog mleka",
+        "ulje za prženje",
+        "so po ukusu",
+        "kurkuma po ukusu",
+        "kari po ukusu",
+        "biber po ukusu",
+        "sušeni korijander po ukusu",
+        "svež korijander za ukrašavanje"
+      ],
+      de: [
+        "1 Hokkaido-Kürbis (oder eine andere Kürbissorte)",
+        "1 Kartoffel",
+        "1 Zwiebel",
+        "1 Karotte",
+        "1 Stück frischer Ingwer (ca. 2 cm)",
+        "2 Knoblauchzehen",
+        "200 ml Kokosmilch",
+        "Öl zum Anbraten",
+        "Salz nach Geschmack",
+        "Kurkuma nach Geschmack",
+        "Curry nach Geschmack",
+        "Pfeffer nach Geschmack",
+        "getrockneter Koriander nach Geschmack",
+        "frischer Koriander zum Garnieren"
+      ],
+      en: [
+        "1 Hokkaido squash (or another type of pumpkin)",
+        "1 potato",
+        "1 onion",
+        "1 carrot",
+        "1 piece of fresh ginger (about 2 cm)",
+        "2 cloves of garlic",
+        "200 ml coconut milk",
+        "oil for frying",
+        "salt to taste",
+        "turmeric to taste",
+        "curry to taste",
+        "pepper to taste",
+        "dried coriander to taste",
+        "fresh coriander for garnishing"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Crni luk sitno iseckaj i proprži na ulju dok ne omekša.",
+        "Dodaj iseckan beli luk i rendani đumbir, prži još minut.",
+        "Dodaj iseckanu šargarepu i krompir, prži kratko zajedno.",
+        "Dodaj iseckanu bundevu, začini solju, kurkumom, karijem, biberom i sušenim korijandrom.",
+        "Prelij vodom tako da povrće bude pokriveno, i kuvaj poklopljeno oko 20–25 minuta dok povrće potpuno ne omekša.",
+        "Skloni sa vatre, dodaj kokosovo mleko i sve izblendaj do kremaste teksture.",
+        "Poslužit toplo, ukrašeno svežim korijandrom."
+      ],
+      de: [
+        "Die Zwiebel fein hacken und in Öl glasig dünsten.",
+        "Den gehackten Knoblauch und den geriebenen Ingwer hinzufügen, noch eine Minute braten.",
+        "Die gehackte Karotte und die Kartoffel hinzufügen, kurz zusammen anbraten.",
+        "Den gehackten Kürbis hinzufügen, mit Salz, Kurkuma, Curry, Pfeffer und getrocknetem Koriander würzen.",
+        "Mit Wasser bedecken, so dass das Gemüse bedeckt ist, und zugedeckt ca. 20–25 Minuten kochen, bis das Gemüse vollständig weich ist.",
+        "Vom Herd nehmen, die Kokosmilch hinzufügen und alles zu einer cremigen Konsistenz pürieren.",
+        "Heiß servieren, mit frischem Koriander garniert."
+      ],
+      en: [
+        "Finely chop the onion and fry in oil until softened.",
+        "Add the chopped garlic and grated ginger, fry for another minute.",
+        "Add the chopped carrot and potato, fry briefly together.",
+        "Add the chopped squash, season with salt, turmeric, curry, pepper and dried coriander.",
+        "Cover with water so that the vegetables are submerged, and cook covered for about 20–25 minutes until the vegetables are completely tender.",
+        "Remove from heat, add the coconut milk and blend everything to a creamy texture.",
+        "Serve hot, garnished with fresh coriander."
+      ]
+    },
+    image: "assets/images/kremasta-supa-od-bundeve.jpg",
+    imgPos: "center 50%",
+    category: "Recepti kada ne znam šta da kuvam",
+    seasonal: true
+  },
+  {
+    number: "64",
+    title: {
+      sr: "Tost sa mladim sirom, smokvama i orasima",
+      de: "Toast mit Frischkäse, Feigen und Walnüssen",
+      en: "Toast with Fresh Cheese, Figs and Walnuts"
+    },
+    subtitle: {
+      sr: "Slatko, kremasto i hrskavo — jutarnji tost koji miriše na jesen",
+      de: "Süß, cremig und knusprig — ein Morgentoast, der nach Herbst duftet",
+      en: "Sweet, creamy and crunchy — a morning toast that smells of autumn"
+    },
+    author_comment: {
+      sr: "Smokve su pravo jesenje blago. U kombinaciji sa kremastim mladim sirom, hrskavim orasima i kapljicom meda, ovaj tost je mali luksuz koji se priprema za minut.",
+      de: "Feigen sind ein echtes Herbstjuwel. In Kombination mit cremigem Frischkäse, knusprigen Walnüssen und einem Tropfen Honig ist dieser Toast ein kleiner Luxus, der in einer Minute zubereitet ist.",
+      en: "Figs are a true autumn treasure. Combined with creamy fresh cheese, crunchy walnuts and a drop of honey, this toast is a small luxury ready in a minute."
+    },
+    prep_time: {
+      sr: "10 minuta",
+      de: "10 Minuten",
+      en: "10 minutes"
+    },
+    ingredients: {
+      sr: [
+        "2 kriške tosiranog hleba",
+        "2–3 sveže smokve",
+        "mladi sir (krem sir) po ukusu",
+        "šaka oraha",
+        "med za preliv"
+      ],
+      de: [
+        "2 Scheiben geröstetes Brot",
+        "2–3 frische Feigen",
+        "Frischkäse nach Geschmack",
+        "eine Handvoll Walnüsse",
+        "Honig zum Beträufeln"
+      ],
+      en: [
+        "2 slices of toasted bread",
+        "2–3 fresh figs",
+        "fresh cheese (cream cheese) to taste",
+        "a handful of walnuts",
+        "honey for drizzling"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Hleb tostiraj do željene hrskavosti.",
+        "Premaži ga izdašnim slojem mladog sira.",
+        "Smokve prepolovi ili iseckaj na kriške i rasporedi po tostu.",
+        "Pospi krupno seckane orahe.",
+        "Prelij medom i odmah poslužit."
+      ],
+      de: [
+        "Das Brot nach Wunsch rösten.",
+        "Mit einer großzügigen Schicht Frischkäse bestreichen.",
+        "Die Feigen halbieren oder in Scheiben schneiden und auf dem Toast verteilen.",
+        "Mit grob gehackten Walnüssen bestreuen.",
+        "Mit Honig beträufeln und sofort servieren."
+      ],
+      en: [
+        "Toast the bread to the desired crunchiness.",
+        "Spread with a generous layer of fresh cheese.",
+        "Halve or slice the figs and arrange on the toast.",
+        "Sprinkle with coarsely chopped walnuts.",
+        "Drizzle with honey and serve immediately."
+      ]
+    },
+    image: "assets/images/tost-sa-smokvama-i-orasima.jpg",
+    imgPos: "center 50%",
+    category: "Jutarnji recepti",
+    seasonal: true
+  },
+  {
+    number: "65",
+    title: {
+      sr: "Zapečena bundeva sa fetom i paradajzom",
+      de: "Gebackener Kürbis mit Feta und Tomaten",
+      en: "Baked Squash with Feta and Tomatoes"
+    },
+    subtitle: {
+      sr: "Jednostavno, mirisno i savršeno za ručak ili večeru",
+      de: "Einfach, aromatisch und perfekt für Mittag- oder Abendessen",
+      en: "Simple, fragrant and perfect for lunch or dinner"
+    },
+    author_comment: {
+      sr: "Ovo jelo je dokaz da se od malo sastojaka može napraviti nešto neverovatno ukusno. Bundeva postaje slatka i mekana, feta se topi, a paradajz puca od soka.",
+      de: "Dieses Gericht beweist, dass man aus wenigen Zutaten etwas unglaublich Leckeres zaubern kann. Der Kürbis wird süß und weich, der Feta schmilzt, und die Tomaten platzen vor Saft.",
+      en: "This dish proves that from a few ingredients you can create something incredibly delicious. The squash becomes sweet and tender, the feta melts, and the tomatoes burst with juice."
+    },
+    prep_time: {
+      sr: "oko 50 minuta",
+      de: "ca. 50 Minuten",
+      en: "about 50 minutes"
+    },
+    ingredients: {
+      sr: [
+        "1 butternut bundeva",
+        "200 g fete",
+        "šaka čeri paradajza",
+        "maslinovo ulje",
+        "so i biber po ukusu",
+        "origano po ukusu",
+        "svež bosiljak za ukrašavanje"
+      ],
+      de: [
+        "1 Butternut-Kürbis",
+        "200 g Feta",
+        "eine Handvoll Kirschtomaten",
+        "Olivenöl",
+        "Salz und Pfeffer nach Geschmack",
+        "Oregano nach Geschmack",
+        "frisches Basilikum zum Garnieren"
+      ],
+      en: [
+        "1 butternut squash",
+        "200 g feta cheese",
+        "a handful of cherry tomatoes",
+        "olive oil",
+        "salt and pepper to taste",
+        "oregano to taste",
+        "fresh basil for garnishing"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Zagrej rernu na 200 °C.",
+        "Butternut bundevu oljušti, prepolovi i iseckaj na krupnije kocke. Rasporedi u pleh za pečenje.",
+        "Pokapaj maslinovim uljem, posoli, pobiberi i pospi origanom.",
+        "Peci 20 minuta, zatim dodaj čeri paradajz i krupno izmrvljenu fetu.",
+        "Peci još 20–25 minuta dok bundeva ne omekša i dobije zlatnu koricu, a feta se ne rastopi.",
+        "Ukrasi svežim bosiljkom i poslužit odmah."
+      ],
+      de: [
+        "Den Ofen auf 200 °C vorheizen.",
+        "Den Butternut-Kürbis schälen, halbieren und in grobe Würfel schneiden. In einem Backblech verteilen.",
+        "Mit Olivenöl beträufeln, salzen, pfeffern und mit Oregano bestreuen.",
+        "20 Minuten backen, dann die Kirschtomaten und den grob zerbröckelten Feta hinzufügen.",
+        "Weitere 20–25 Minuten backen, bis der Kürbis weich ist und eine goldene Kruste hat und der Feta geschmolzen ist.",
+        "Mit frischem Basilikum garnieren und sofort servieren."
+      ],
+      en: [
+        "Preheat the oven to 200 °C.",
+        "Peel the butternut squash, halve it and cut into large cubes. Spread in a baking tray.",
+        "Drizzle with olive oil, season with salt and pepper and sprinkle with oregano.",
+        "Bake for 20 minutes, then add the cherry tomatoes and coarsely crumbled feta.",
+        "Bake for another 20–25 minutes until the squash is tender and golden, and the feta has melted.",
+        "Garnish with fresh basil and serve immediately."
+      ]
+    },
+    image: "assets/images/zapecena-bundeva-sa-fetom.jpg",
+    imgPos: "center 50%",
+    category: "Recepti koji mirišu iz rerne",
+    seasonal: true
+  },
+  {
+    number: "66",
+    title: {
+      sr: "Jesenja tortica sa urmama i bundevom",
+      de: "Herbsttörtchen mit Datteln und Kürbis",
+      en: "Autumn Cake with Dates and Squash"
+    },
+    subtitle: {
+      sr: "Mekana, mirisna i bez grižnje savesti — savršena uz kafu",
+      de: "Weich, aromatisch und ohne schlechtes Gewissen — perfekt zum Kaffee",
+      en: "Soft, fragrant and guilt-free — perfect with coffee"
+    },
+    author_comment: {
+      sr: "Ova tortica je moja jesenja tajna. Urme daju prirodnu slatkoću, bundeva vlažnost, a mešavina začina za medenjake toplinu koju tražimo u oktobru. I da — može se jesti za doručak.",
+      de: "Dieses Törtchen ist mein Herbstgeheimnis. Datteln geben natürliche Süße, Kürbis Feuchtigkeit, und die Lebkuchenmischung die Wärme, die wir im Oktober suchen. Und ja — man kann es zum Frühstück essen.",
+      en: "This cake is my autumn secret. Dates give natural sweetness, squash moisture, and the gingerbread spice mix the warmth we crave in October. And yes — it can be eaten for breakfast."
+    },
+    prep_time: {
+      sr: "oko 60 minuta",
+      de: "ca. 60 Minuten",
+      en: "about 60 minutes"
+    },
+    ingredients: {
+      sr: [
+        "200 g urmi (bez koštica)",
+        "200 ml kokosovog mleka",
+        "200 g pire od butternut bundeve",
+        "200 g brašna",
+        "2 kašičice mešavine začina za medenjake",
+        "1 kašičica praška za pecivo",
+        "1 kesica vanilin šećera",
+        "prstohvat soli",
+        "50 ml maslinovog ulja",
+        "šećer u prahu za ukrašavanje"
+      ],
+      de: [
+        "200 g Datteln (entkernt)",
+        "200 ml Kokosmilch",
+        "200 g Butternut-Kürbispüree",
+        "200 g Mehl",
+        "2 TL Lebkuchengewürzmischung",
+        "1 TL Backpulver",
+        "1 Päckchen Vanillezucker",
+        "eine Prise Salz",
+        "50 ml Olivenöl",
+        "Puderzucker zum Bestäuben"
+      ],
+      en: [
+        "200 g dates (pitted)",
+        "200 ml coconut milk",
+        "200 g butternut squash purée",
+        "200 g flour",
+        "2 tsp gingerbread spice mix",
+        "1 tsp baking powder",
+        "1 sachet vanilla sugar",
+        "a pinch of salt",
+        "50 ml olive oil",
+        "icing sugar for dusting"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Zagrej rernu na 175 °C. Kalup za tortu (oko 20 cm) obloži papirom za pečenje.",
+        "Urme sitno iseckaj ili izblendaj sa kokosovim mlekom u glatku pastu.",
+        "U činiji pomešaj brašno, začine za medenjake, prašak za pecivo, vanilin šećer i so.",
+        "U suvu mešavinu dodaj pire od bundeve, maslinovo ulje i pastu od urmi. Sve dobro izmešaj do ujednačenog testa.",
+        "Izlij u pripremljeni kalup i poravnaj površinu.",
+        "Peci 35–40 minuta. Provjeri čačkalicom — kada izađe suva, tortica je gotova.",
+        "Ohladi potpuno pre sečenja i pre serviranja pospi šećerom u prahu."
+      ],
+      de: [
+        "Den Ofen auf 175 °C vorheizen. Eine Tortenform (ca. 20 cm) mit Backpapier auslegen.",
+        "Die Datteln fein hacken oder mit der Kokosmilch zu einer glatten Paste pürieren.",
+        "In einer Schüssel Mehl, Lebkuchengewürze, Backpulver, Vanillezucker und Salz vermischen.",
+        "Zur trockenen Mischung das Kürbispüree, Olivenöl und die Dattelpaste hinzufügen. Alles gut zu einem gleichmäßigen Teig verrühren.",
+        "In die vorbereitete Form gießen und die Oberfläche glätten.",
+        "35–40 Minuten backen. Mit einem Zahnstocher prüfen — wenn er trocken herauskommt, ist das Törtchen fertig.",
+        "Vollständig abkühlen lassen vor dem Schneiden und vor dem Servieren mit Puderzucker bestäuben."
+      ],
+      en: [
+        "Preheat the oven to 175 °C. Line a cake tin (about 20 cm) with baking paper.",
+        "Finely chop the dates or blend them with the coconut milk into a smooth paste.",
+        "In a bowl, mix together the flour, gingerbread spices, baking powder, vanilla sugar and salt.",
+        "Add the squash purée, olive oil and date paste to the dry mixture. Mix everything well into a uniform batter.",
+        "Pour into the prepared tin and smooth the surface.",
+        "Bake for 35–40 minutes. Check with a toothpick — when it comes out dry, the cake is done.",
+        "Cool completely before cutting and dust with icing sugar before serving."
+      ]
+    },
+    note: "Ova tortica je najlepša kada se potpuno ohladi, jer tada njena tekstura postaje čvršća i lakša za sečenje.",
+    image: "assets/images/jesenja-tortica-sa-urmama.jpg",
+    imgPos: "center 50%",
+    category: "Recepti uz kafu",
+    seasonal: true
+  },
+  {
+    number: "67",
+    title: {
+      sr: "Baba Ganoush – Dip od plavog patlidžana i tahinija",
+      de: "Baba Ganoush – Dip aus gegrillter Aubergine und Tahini",
+      en: "Baba Ganoush – Aubergine and Tahini Dip"
+    },
+    subtitle: {
+      sr: "Dimljeni, kremasti namaz sa Bliskog istoka",
+      de: "Rauchiger, cremiger Aufstrich aus dem Nahen Osten",
+      en: "Smoky, creamy spread from the Middle East"
+    },
+    author_comment: {
+      sr: "Dragana kaže da je ovo jedan od njenih omiljenih recepata — jednostavan, ali pun karaktera. Patlidžan pečen direktno na vatri dobija taj prepoznatljiv dimljeni ukus koji čini razliku.",
+      de: "Dragana sagt, dies ist eines ihrer Lieblingsrezepte — einfach, aber voller Charakter. Die direkt auf der Flamme gebratene Aubergine bekommt diesen unverkennbaren Rauchgeschmack, der den Unterschied macht.",
+      en: "Dragana says this is one of her favourite recipes — simple but full of character. The aubergine roasted directly over the flame gets that distinctive smoky flavour that makes all the difference."
+    },
+    prep_time: {
+      sr: "oko 60–80 minuta",
+      de: "ca. 60–80 Minuten",
+      en: "about 60–80 minutes"
+    },
+    ingredients: {
+      sr: [
+        "1–2 veća plava patlidžana",
+        "tahini po ukusu",
+        "so po ukusu",
+        "maslinovo ulje za preliv",
+        "zrna nara za ukrašavanje",
+        "melasa od nara po ukusu"
+      ],
+      de: [
+        "1–2 große Auberginen",
+        "Tahini nach Geschmack",
+        "Salz nach Geschmack",
+        "Olivenöl zum Beträufeln",
+        "Granatapfelkerne zum Garnieren",
+        "Granatapfelmelasse nach Geschmack"
+      ],
+      en: [
+        "1–2 large aubergines",
+        "tahini to taste",
+        "salt to taste",
+        "olive oil for drizzling",
+        "pomegranate seeds for garnishing",
+        "pomegranate molasses to taste"
+      ]
+    },
+    instructions: {
+      sr: [
+        "Patlidžane opeci direktno na plamenu šporeta ili u rerni na maksimalnoj temperaturi, okrećući ih dok koža ne bude potpuno zacrnjela i ne poprska, a unutrašnjost omekša (oko 20–30 minuta).",
+        "Ohladi patlidžane, zatim ih oguli i ocedi višak tečnosti.",
+        "Meso patlidžana krupno iseckaj viljuškom ili izblendaj — za rustičniju teksturu preporučuje se viljuška.",
+        "Pomešaj sa tahinijem i solju po ukusu.",
+        "Prelij maslinovim uljem i ukrasi zrnima nara i kapljicom melase od nara.",
+        "Poslužit uz svež ili prepečen domaći hleb."
+      ],
+      de: [
+        "Die Auberginen direkt auf der Gasflamme oder im Ofen bei maximaler Temperatur rösten, dabei wenden, bis die Haut vollständig geschwärzt und geplatzt ist und das Innere weich ist (ca. 20–30 Minuten).",
+        "Die Auberginen abkühlen lassen, dann schälen und die überschüssige Flüssigkeit abtropfen lassen.",
+        "Das Auberginenfleisch mit einer Gabel grob zerkleinern oder pürieren — für eine rustikalere Textur wird die Gabel empfohlen.",
+        "Mit Tahini und Salz nach Geschmack vermischen.",
+        "Mit Olivenöl beträufeln und mit Granatapfelkernen und einem Tropfen Granatapfelmelasse garnieren.",
+        "Mit frischem oder geröstetem Hausbrot servieren."
+      ],
+      en: [
+        "Roast the aubergines directly over the gas flame or in the oven at maximum temperature, turning them until the skin is completely blackened and blistered and the inside is soft (about 20–30 minutes).",
+        "Let the aubergines cool, then peel them and drain off excess liquid.",
+        "Coarsely mash the aubergine flesh with a fork or blend — a fork is recommended for a more rustic texture.",
+        "Mix with tahini and salt to taste.",
+        "Drizzle with olive oil and garnish with pomegranate seeds and a drizzle of pomegranate molasses.",
+        "Serve with fresh or toasted homemade bread."
+      ]
+    },
+    note: "Za lepšu, rustičnu teksturu koristite viljušku umesto blendera. Poslužite uz svež ili prepečen domaći hleb.",
+    image: "assets/images/baba-ganoush.jpg",
+    imgPos: "center 50%",
+    category: "Jutarnji recepti"
   }
 ];

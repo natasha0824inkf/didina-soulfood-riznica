@@ -78,6 +78,79 @@ function toggleTheme() {
   updateThemeButton();
 }
 
+// ---- ACCESSIBILITY PANEL ----
+function initA11y() {
+  const html = document.documentElement;
+
+  // Restore saved settings
+  const savedFont = localStorage.getItem('didina-font-size') || 'md';
+  const savedColorblind = localStorage.getItem('didina-colorblind') === 'true';
+  const savedFokus = localStorage.getItem('didina-fokus') === 'true';
+
+  if (savedFont !== 'md') html.setAttribute('data-font-size', savedFont);
+  if (savedColorblind) { html.classList.add('colorblind-mode'); html.style.filter = 'grayscale(1) contrast(1.15)'; }
+  if (savedFokus) html.classList.add('fokus-mod');
+
+  const btn = document.getElementById('a11yBtn');
+  const panel = document.getElementById('a11yPanel');
+  if (!btn || !panel) return;
+
+  // Sync switch states
+  const cbSwitch = document.getElementById('colorblindSwitch');
+  const fkSwitch = document.getElementById('fokusSwitch');
+  if (cbSwitch) { cbSwitch.classList.toggle('on', savedColorblind); cbSwitch.setAttribute('aria-checked', savedColorblind); }
+  if (fkSwitch) { fkSwitch.classList.toggle('on', savedFokus); fkSwitch.setAttribute('aria-checked', savedFokus); }
+
+  // Sync font pill
+  document.querySelectorAll('.a11y-font-pill').forEach(p => p.classList.toggle('active', p.dataset.size === savedFont));
+
+  // Open / close
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    const isOpen = panel.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+  });
+  document.addEventListener('click', e => {
+    if (!btn.contains(e.target) && !panel.contains(e.target)) {
+      panel.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Font size
+  document.querySelectorAll('.a11y-font-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      const size = pill.dataset.size;
+      document.querySelectorAll('.a11y-font-pill').forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      if (size === 'md') html.removeAttribute('data-font-size');
+      else html.setAttribute('data-font-size', size);
+      localStorage.setItem('didina-font-size', size);
+    });
+  });
+
+  // Colorblind switch
+  if (cbSwitch) {
+    cbSwitch.addEventListener('click', () => {
+      const on = html.classList.toggle('colorblind-mode');
+      html.style.filter = on ? 'grayscale(1) contrast(1.15)' : '';
+      cbSwitch.classList.toggle('on', on);
+      cbSwitch.setAttribute('aria-checked', on);
+      localStorage.setItem('didina-colorblind', on);
+    });
+  }
+
+  // Fokus switch
+  if (fkSwitch) {
+    fkSwitch.addEventListener('click', () => {
+      const on = html.classList.toggle('fokus-mod');
+      fkSwitch.classList.toggle('on', on);
+      fkSwitch.setAttribute('aria-checked', on);
+      localStorage.setItem('didina-fokus', on);
+    });
+  }
+}
+
 function updateThemeButton() {
   const isDark = document.documentElement.classList.contains('dark-mode');
   document.querySelectorAll('.theme-toggle').forEach(btn => {
@@ -274,8 +347,15 @@ function populateModal(recipe) {
   if (comment) { commentEl.textContent = `„${comment}"`; commentEl.hidden = false; }
   else          { commentEl.hidden = true; }
 
-  overlay.querySelector('#modalIngredients').innerHTML =
-    trArr(recipe.ingredients).map(ing => `<li>${ing}</li>`).join('');
+  const ingrSections = recipe.ingredient_sections
+    ? (recipe.ingredient_sections[currentLang] || recipe.ingredient_sections.sr)
+    : null;
+  overlay.querySelector('#modalIngredients').innerHTML = ingrSections
+    ? ingrSections.map(s =>
+        `<li class="ingr-section-title">${s.title}</li>` +
+        s.items.map(i => `<li>${i}</li>`).join('')
+      ).join('')
+    : trArr(recipe.ingredients).map(ing => `<li>${ing}</li>`).join('');
 
   overlay.querySelector('#modalInstructions').innerHTML =
     trArr(recipe.instructions).map((step, i) =>
@@ -392,6 +472,8 @@ let searchQuery  = '';
 function renderFilterButtons() {
   const container = document.getElementById('filterButtons');
   if (!container) return;
+  const grid = document.getElementById('recipeGrid');
+  const isSeasonalPage = grid && grid.dataset.seasonal === 'true';
 
   const categories = [...new Set(recipes.map(r => r.category))];
   container.innerHTML =
@@ -400,7 +482,8 @@ function renderFilterButtons() {
       const info  = getCategoryInfo(cat);
       const label = t(info.label_key);
       return `<button class="filter-btn${activeFilter === cat ? ' active' : ''}" data-filter="${cat}">${info.emoji} ${label}</button>`;
-    }).join('');
+    }).join('') +
+    (!isSeasonalPage ? `<button class="filter-btn${activeFilter === '__seasonal__' ? ' active' : ''}" data-filter="__seasonal__">🍂 ${t('cat_seasonal')}</button>` : '');
 
   container.querySelectorAll('.filter-btn').forEach(btn => {
     btn.addEventListener('click', function() {
@@ -415,13 +498,17 @@ function renderRecipes() {
   const grid = document.getElementById('recipeGrid');
   if (!grid) return;
 
+  const isSeasonalPage = grid.dataset.seasonal === 'true';
   const filtered = recipes.filter(recipe => {
-    const matchCat = activeFilter === 'all' || recipe.category === activeFilter;
+    const matchCat = activeFilter === '__seasonal__'
+      ? recipe.seasonal === true
+      : (activeFilter === 'all' || recipe.category === activeFilter);
     const q        = searchQuery.toLowerCase();
     const title    = tr(recipe.title).toLowerCase();
     const sub      = tr(recipe.subtitle).toLowerCase();
     const matchSearch = !q || title.includes(q) || sub.includes(q) || recipe.category.toLowerCase().includes(q);
-    return matchCat && matchSearch;
+    const matchSeasonal = !isSeasonalPage || recipe.seasonal === true;
+    return matchCat && matchSearch && matchSeasonal;
   });
 
   const infoEl = document.getElementById('resultsInfo');
@@ -462,7 +549,7 @@ function renderRecipes() {
 function renderFeaturedGrid() {
   const grid = document.getElementById('featuredGrid');
   if (!grid) return;
-  grid.innerHTML = recipes.slice(0, 6).map(r => createRecipeCardHTML(r)).join('');
+  grid.innerHTML = recipes.slice(0, 8).map(r => createRecipeCardHTML(r)).join('');
   grid.querySelectorAll('.recipe-card').forEach(card => {
     card.addEventListener('click', function(e) {
       if (!e.target.classList.contains('fav-toggle')) openModal(this.dataset.recipeNumber);
@@ -509,6 +596,9 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.addEventListener('click', toggleTheme);
   });
   updateThemeButton();
+
+  // Accessibility panel
+  initA11y();
 
   // Language switcher
   document.querySelectorAll('.lang-btn').forEach(btn => {
