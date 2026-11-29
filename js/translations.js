@@ -71,6 +71,7 @@ const translations = {
     page_seasonal_title: 'Sezonski recepti',
     page_seasonal_subtitle: 'Recepti koji prate ritam prirode — bundeva, smokve, orasi i toplina jeseni',
     nav_seasonal: 'Sezonski recepti',
+    cat_seasonal: 'Sezonski',
 
     footer_text: 'Napravljeno s ljubavlju za sve koji veruju da je hrana jezik duše.',
     footer_rights: 'Sva prava zadržana.',
@@ -196,6 +197,7 @@ const translations = {
     page_seasonal_title: 'Saisonale Rezepte',
     page_seasonal_subtitle: 'Rezepte im Rhythmus der Natur — Kürbis, Feigen, Walnüsse und Herbstwärme',
     nav_seasonal: 'Saisonal',
+    cat_seasonal: 'Saisonal',
 
     footer_text: 'Mit Liebe gemacht — für alle, die glauben, dass Essen die Sprache der Seele ist.',
     footer_rights: 'Alle Rechte vorbehalten.',
@@ -321,6 +323,7 @@ const translations = {
     page_seasonal_title: 'Seasonal Recipes',
     page_seasonal_subtitle: 'Recipes that follow the rhythm of nature — squash, figs, walnuts and autumn warmth',
     nav_seasonal: 'Seasonal',
+    cat_seasonal: 'Seasonal',
 
     footer_text: 'Made with love, for everyone who believes food is the language of the soul.',
     footer_rights: 'All rights reserved.',

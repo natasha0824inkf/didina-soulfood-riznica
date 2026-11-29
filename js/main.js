@@ -472,6 +472,8 @@ let searchQuery  = '';
 function renderFilterButtons() {
   const container = document.getElementById('filterButtons');
   if (!container) return;
+  const grid = document.getElementById('recipeGrid');
+  const isSeasonalPage = grid && grid.dataset.seasonal === 'true';
 
   const categories = [...new Set(recipes.map(r => r.category))];
   container.innerHTML =
@@ -480,7 +482,8 @@ function renderFilterButtons() {
       const info  = getCategoryInfo(cat);
       const label = t(info.label_key);
       return `<button class="filter-btn${activeFilter === cat ? ' active' : ''}" data-filter="${cat}">${info.emoji} ${label}</button>`;
-    }).join('');
+    }).join('') +
+    (!isSeasonalPage ? `<button class="filter-btn${activeFilter === '__seasonal__' ? ' active' : ''}" data-filter="__seasonal__">🍂 ${t('cat_seasonal')}</button>` : '');
 
   container.querySelectorAll('.filter-btn').forEach(btn => {
     btn.addEventListener('click', function() {
@@ -497,7 +500,9 @@ function renderRecipes() {
 
   const isSeasonalPage = grid.dataset.seasonal === 'true';
   const filtered = recipes.filter(recipe => {
-    const matchCat = activeFilter === 'all' || recipe.category === activeFilter;
+    const matchCat = activeFilter === '__seasonal__'
+      ? recipe.seasonal === true
+      : (activeFilter === 'all' || recipe.category === activeFilter);
     const q        = searchQuery.toLowerCase();
     const title    = tr(recipe.title).toLowerCase();
     const sub      = tr(recipe.subtitle).toLowerCase();
