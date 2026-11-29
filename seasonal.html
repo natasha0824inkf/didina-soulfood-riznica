@@ -160,20 +160,41 @@
   </div>
 </footer>
 
-<!-- FAVORITES MODAL -->
-<div class="favorites-modal" id="favoritesModal" role="dialog" aria-modal="true" aria-label="Omiljeni recepti">
-  <div class="favorites-modal-inner">
-    <button class="favorites-close" id="favoritesClose" aria-label="Zatvori">✕</button>
-    <h2 class="favorites-modal-title">🤍 Omiljeni recepti</h2>
-    <div class="favorites-list" id="favoritesList"></div>
+<!-- FAVORITES PANEL -->
+<aside class="favorites-panel" id="favoritesPanel">
+  <div class="favorites-panel-header">
+    <span class="favorites-panel-title" data-i18n="favorites_title">Moji omiljeni recepti</span>
+    <button class="close-favorites-btn" id="closeFavPanel">×</button>
   </div>
-</div>
+  <div class="favorites-list" id="favoritesList"></div>
+</aside>
 
-<!-- RECIPE MODAL -->
-<div class="recipe-modal" id="recipeModal" role="dialog" aria-modal="true">
-  <div class="recipe-modal-inner">
-    <button class="modal-close" id="modalClose" aria-label="Zatvori recept">✕</button>
-    <div class="modal-content" id="modalContent"></div>
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" tabindex="-1">
+    <div class="modal-header">
+      <button class="modal-close" id="closeModal" aria-label="Zatvori">×</button>
+      <div class="modal-category-badge" id="modalCategory"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+    </div>
+    <div id="modalHeroImage" class="modal-hero-image" hidden></div>
+    <div class="modal-body">
+      <div class="modal-meta-item" id="modalTime"></div>
+      <blockquote class="modal-comment" id="modalComment" hidden></blockquote>
+      <h3 class="modal-section-title" data-i18n="ingredients">Sastojci</h3>
+      <ul class="ingredients-list" id="modalIngredients"></ul>
+      <h3 class="modal-section-title" data-i18n="instructions">Priprema</h3>
+      <ol class="instructions-list" id="modalInstructions"></ol>
+      <div class="modal-actions">
+        <button class="modal-fav-btn" id="modalFavBtn">🤍 <span data-i18n="add_favorite">Dodaj u omiljene</span></button>
+        <button class="modal-share-btn" id="modalShareBtn">↗ <span data-i18n="share_recipe">Podeli recept</span></button>
+      </div>
+      <div class="modal-nav">
+        <button class="modal-nav-btn" id="modalPrevBtn">← <span data-i18n="prev_recipe">Prethodni</span></button>
+        <button class="modal-nav-btn" id="modalNextBtn"><span data-i18n="next_recipe">Sledeći</span> →</button>
+      </div>
+    </div>
   </div>
 </div>
 
