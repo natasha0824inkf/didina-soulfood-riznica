@@ -70,7 +70,7 @@ const translations = {
     page_recipes_subtitle: 'Pronađite savršen recept za svaki trenutak dana',
     page_seasonal_title: 'Sezonski recepti',
     page_seasonal_subtitle: 'Recepti koji prate ritam prirode — bundeva, smokve, orasi i toplina jeseni',
-    nav_seasonal: 'Sezonski',
+    nav_seasonal: 'Sezonski recepti',
 
     footer_text: 'Napravljeno s ljubavlju za sve koji veruju da je hrana jezik duše.',
     footer_rights: 'Sva prava zadržana.',
