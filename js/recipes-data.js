@@ -2743,9 +2743,9 @@ const recipes = [
       en: "Autumn Cake with Dates and Squash"
     },
     subtitle: {
-      sr: "Mekana, mirisna i bez grižnje savesti — savršena uz kafu",
-      de: "Weich, aromatisch und ohne schlechtes Gewissen — perfekt zum Kaffee",
-      en: "Soft, fragrant and guilt-free — perfect with coffee"
+      sr: "Mekana, mirisna — savršena uz kafu",
+      de: "Weich und aromatisch — perfekt zum Kaffee",
+      en: "Soft and fragrant — perfect with coffee"
     },
     author_comment: {
       sr: "Ova tortica je moja jesenja tajna. Urme daju prirodnu slatkoću, bundeva vlažnost, a mešavina začina za medenjake toplinu koju tražimo u oktobru. I da — može se jesti za doručak.",
@@ -2800,9 +2800,9 @@ const recipes = [
         "Zagrej rernu na 175 °C. Kalup za tortu (oko 20 cm) obloži papirom za pečenje.",
         "Urme sitno iseckaj ili izblendaj sa kokosovim mlekom u glatku pastu.",
         "U činiji pomešaj brašno, začine za medenjake, prašak za pecivo, vanilin šećer i so.",
-        "U suvu mešavinu dodaj pire od bundeve, maslinovo ulje i pastu od urmi. Sve dobro izmešaj do ujednačenog testa.",
+        "U suvu mešavinu dodaj rendanu bundevu, maslinovo ulje i pastu od urmi. Sve dobro izmešaj do ujednačenog testa.",
         "Izlij u pripremljeni kalup i poravnaj površinu.",
-        "Peci 35–40 minuta. Provjeri čačkalicom — kada izađe suva, tortica je gotova.",
+        "Peci 35–40 minuta. Proveri čačkalicom — kada izađe suva, tortica je gotova.",
         "Ohladi potpuno pre sečenja i pre serviranja pospi šećerom u prahu."
       ],
       de: [
